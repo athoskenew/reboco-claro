@@ -117,3 +117,5 @@
     grid-template-columns: 1fr;
   }
 }
+
+.bottom a { display: inline-flex; align-items: center; min-height: 44px; padding: 0 4px; }
